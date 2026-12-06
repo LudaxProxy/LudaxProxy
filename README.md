@@ -54,7 +54,9 @@ A free, open-source proxy switcher for Chrome with a built-in leak test. Works w
 - Proxy tester, list import, SwitchyOmega / ZeroOmega backup import
 - No account, no analytics, passwords stay on your computer
 
-[Product page](https://ludaxproxy.com/chrome-extension?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Download](https://github.com/LudaxProxy/ludax-proxy-switcher/releases) · [Source](https://github.com/LudaxProxy/ludax-proxy-switcher)
+[![Add to Chrome from the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Add_to_Chrome-7c3aed?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/ludaxproxy-switcher/enkmkgpplmgdpdolflemmnkhkpnmngpi?utm_source=github&utm_medium=profile&utm_campaign=readme) [![Chrome Web Store version](https://img.shields.io/chrome-web-store/v/enkmkgpplmgdpdolflemmnkhkpnmngpi?label=version&color=7c3aed)](https://chromewebstore.google.com/detail/ludaxproxy-switcher/enkmkgpplmgdpdolflemmnkhkpnmngpi?utm_source=github&utm_medium=profile&utm_campaign=readme)
+
+[Add to Chrome](https://chromewebstore.google.com/detail/ludaxproxy-switcher/enkmkgpplmgdpdolflemmnkhkpnmngpi?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Product page](https://ludaxproxy.com/chrome-extension?utm_source=github&utm_medium=profile&utm_campaign=readme) · [Source](https://github.com/LudaxProxy/ludax-proxy-switcher)
 
 <br clear="right">
 
