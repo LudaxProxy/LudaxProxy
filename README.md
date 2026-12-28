@@ -35,9 +35,9 @@ curl -x "http://resi-USERNAME:PASSWORD-country-us@gw.ludaxproxy.com:7777" https:
 | Product | Best for | Targeting | Browser TLS fingerprint |
 | --- | --- | --- | --- |
 | [Residential](https://ludaxproxy.com/products/residential-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | Scraping, SEO tracking, price checks | 137 countries, region, city | – |
-| [Residential TLS](https://ludaxproxy.com/products/residential-tls-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | Sites that block scripts by their TLS handshake | 137 countries, region, city | ✓ 140 profiles |
+| [Residential TLS](https://ludaxproxy.com/products/residential-tls-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | Sites that block scripts by their TLS handshake | 137 countries, region, city | ✓ 144 profiles |
 | [Residential Premium](https://ludaxproxy.com/products/residential-premium-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | The hardest targets, multi-account work | 219 countries, state, city, ASN, device | – |
-| [Residential Premium TLS](https://ludaxproxy.com/products/residential-premium-tls-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | Premium pool plus browser handshakes | 219 countries, state, city, ASN, device | ✓ 140 profiles |
+| [Residential Premium TLS](https://ludaxproxy.com/products/residential-premium-tls-proxies?utm_source=github&utm_medium=profile&utm_campaign=readme) | Premium pool plus browser handshakes | 219 countries, state, city, ASN, device | ✓ 144 profiles |
 
 All plans: rotating or sticky IPs (up to 1000 minutes), prepaid per GB, pay in crypto. HTTP on every plan; SOCKS5 on Residential and Residential Premium. [Compare plans →](https://ludaxproxy.com/pricing?utm_source=github&utm_medium=profile&utm_campaign=readme)
 
